@@ -1,0 +1,649 @@
+/* --- APKA COMPLETE ORIGINAL CODE --- */
+
+/* General Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #809c23;
+    /* Outer Green Background */
+}
+
+.page-wrapper {
+    min-height: 100vh;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.content-container {
+    width: 100%;
+    max-width: 1170px;
+    background-color: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Header Styles */
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 20px;
+}
+
+.logo {
+    max-height: 80px;
+    width: auto;
+}
+
+.contact-social-area {
+    display: flex;
+    align-items: center;
+}
+
+.social-links {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.social-links img {
+    width: 24px;
+    height: 24px;
+    transition: transform 0.2s;
+}
+
+.social-links img:hover {
+    transform: scale(1.1);
+}
+
+.phone-info {
+    font-weight: 600;
+    color: #333;
+    margin-left: 10px;
+    font-size: 14px;
+}
+
+/* Navbar Container */
+.navbar-container {
+    width: 100%;
+    padding: 5px 0;
+}
+
+.custom-navbar {
+    display: flex;
+    background: linear-gradient(to bottom, #769f26 0%, #3d7318 100%);
+    border-radius: 5px;
+    overflow: hidden;
+    border: 1px solid #2d5612;
+    flex-wrap: wrap;
+    min-height: 50px; /* height 50px se min-height ki taake mobile pe khul sake */
+}
+
+.nav-item {
+    color: white;
+    padding: 12px 15px;
+    font-size: 13px;
+    font-weight: 500;
+    text-align: center;
+    cursor: pointer;
+    border-right: 1px solid rgba(255, 255, 255, 0.2);
+    flex-grow: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.3s;
+    text-decoration: none; /* underline remove */
+}
+
+.nav-item:hover {
+    background: #2d5612;
+}
+
+.nav-item:last-child {
+    border-right: none;
+}
+
+.train-icon {
+    margin-left: 5px;
+    height: 16px;
+}
+
+/* Responsive Mobile View - Moved to bottom later for priority */
+
+.centerimg {
+    display: grid;
+    grid-template-columns: 280px 1fr; /* Desktop default layout */
+    gap: 20px;
+}
+
+.centerimg img {
+    height: 70px;
+    margin-top: 30px;
+}
+
+.img2 img {
+    width: 100%;
+    /* ✅ container ke andar rahe */
+    max-width: 100%;
+    height: auto;
+}
+
+.img3 img {
+    height: 250px;
+    width: 230px;
+}
+
+.img4 img {
+    height: 210px;
+    width: 230px;
+}
+
+/* Profiles Container */
+.img5 {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+    /* Mobile friendly */
+}
+
+/* Individual Card Styling */
+.profile-card {
+    text-align: center;
+    max-width: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.profile-card img {
+    width: 170px;
+    height: 195px;
+    object-fit: cover;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-bottom: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Text Styling based on Railway Colors */
+.profile-info {
+    line-height: 1.3;
+}
+
+.official-name {
+    font-size: 14px;
+    color: #3d7318;
+    /* Official Green */
+    font-weight: bold;
+    margin: 5px 0 2px 0;
+}
+
+.official-post {
+    font-size: 12px;
+    color: #444;
+    margin: 0;
+    font-weight: 500;
+}
+
+.official-dept {
+    font-size: 11px;
+    color: #3d7318;
+    margin: 0;
+    font-weight: bold;
+}
+
+.imgp img {
+    height: 100px;
+}
+
+.official-bio {
+    padding-left: 200px;
+    font-size: 14px;
+}
+
+#la {
+    height: 5px;
+    width: 290px;
+    background-color: yellow;
+}
+
+#lasa {
+    margin-left: 60px;
+    margin-top: 20px;
+    color: #2d5612;
+}
+
+.h {
+    display: grid;
+    grid-template-columns: auto auto;
+}
+
+.gelery {
+    height: 40px;
+    width: 40px;
+    background-color: yellow;
+    margin-left: 500px;
+    margin-bottom: 70px;
+    padding-bottom: 40px;
+}
+
+#hi {
+    margin-left: 300px;
+}
+
+/* Slider Section */
+.container {
+    width: 100%;
+    max-width: 900px;
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    user-select: none;
+}
+
+/* Tabs */
+.tabs {
+    display: flex;
+    gap: 15px;
+}
+
+.tab {
+    font-size: 18px;
+    font-weight: bold;
+    color: #4b7a1a;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+.tab.active {
+    border: 1px solid #ccc;
+    border-bottom: 2px solid white;
+    border-radius: 6px 6px 0 0;
+    margin-bottom: -2px;
+    z-index: 2;
+}
+
+.yellow-line {
+    height: 3px;
+    background-color: #ffd700;
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+/* Video Track */
+.video-wrapper {
+    overflow: hidden;
+    width: 100%;
+}
+
+.video-track {
+    display: flex;
+    gap: 15px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    padding: 5px 0;
+}
+
+.video-track::-webkit-scrollbar {
+    display: none;
+}
+
+/* Card Size for 2.5 view and short height */
+.card {
+    min-width: calc(40% - 15px);
+    height: 140px;
+    background: #000;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    overflow: hidden;
+}
+
+video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Custom Draggable Bar */
+.slider-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.arrow {
+    cursor: pointer;
+    color: #888;
+    font-size: 16px;
+    padding: 5px;
+}
+
+.scroll-track {
+    flex-grow: 1;
+    height: 8px;
+    background: #eee;
+    border-radius: 10px;
+    position: relative;
+    cursor: pointer;
+}
+
+.scroll-thumb {
+    position: absolute;
+    height: 100%;
+    width: 80px;
+    background: #888;
+    border-radius: 10px;
+    cursor: grab;
+    left: 0;
+    top: 0;
+}
+
+.scroll-thumb:active {
+    cursor: grabbing;
+    background: #666;
+}
+
+/* table / Important Updates */
+.containerr1 {
+    width: 100%;
+    max-width: 750px;
+}
+
+.header-title {
+    color: #2e7d32;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 5px;
+    text-transform: uppercase;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+/* Important: .grid-container ke andar jo cards hain unka design */
+.grid-container .card {
+    border: 1px solid #2e7d32;
+    padding: 15px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    min-height: 120px;
+    background-color: #fff;
+    transition: transform 0.2s;
+    min-width: unset; /* Slider cards se override rokne ke liye */
+    height: auto;
+}
+
+.grid-container .card:hover {
+    background-color: #f9f9f9;
+}
+
+.grid-container .card a {
+    text-decoration: underline;
+    color: #2e7d32;
+    font-weight: bold;
+    font-size: 14px;
+    line-height: 1.3;
+    margin-bottom: 8px;
+}
+
+.grid-container .card p {
+    color: #2e7d32;
+    font-size: 13px;
+    margin-top: 5px;
+    line-height: 1.4;
+}
+
+/* Footer Styles */
+.site-footer {
+    margin-top: 40px;
+    border-top: 4px solid #769f26;
+    padding-top: 30px;
+}
+
+.footer-links-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 0 10px 40px 10px;
+}
+
+.footer-col {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-col a {
+    text-decoration: none;
+    color: #4b7a1a;
+    font-size: 14px;
+    transition: color 0.2s;
+}
+
+.footer-col a:hover {
+    color: #2d5612;
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    background-color: #3d7318;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 25px;
+    margin: 0 -20px -20px -20px;
+    border-bottom-left-radius: 12px;
+    border-bottom-right-radius: 12px;
+    font-size: 13px;
+}
+
+.footer-meta {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer-social {
+    display: flex;
+    gap: 15px;
+    border-right: 1px solid rgba(255, 255, 255, 0.3);
+    padding-right: 20px;
+}
+
+.footer-social a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.footer-nav-links {
+    display: flex;
+    gap: 15px;
+}
+
+.footer-nav-links a {
+    color: white;
+    text-decoration: none;
+    padding-right: 15px;
+    border-right: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.footer-nav-links a:last-child {
+    border-right: none;
+}
+
+/* --- ADAPTIVE RESPONSIVENESS (Fixing Overflow & Layout) --- */
+
+@media (max-width: 1024px) {
+    .official-bio {
+        padding-left: 20px; /* Tablet pe padding reset */
+    }
+}
+
+@media (max-width: 768px) {
+    .main-header {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .nav-item {
+        min-width: 50%;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .centerimg {
+        grid-template-columns: 1fr; /* Sidebar becomes top section */
+    }
+
+    .centerimg > div:first-child {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .img3 img, .img4 img, .imgp img {
+        width: 100%;
+        max-width: 300px;
+        height: auto;
+    }
+
+    .footer-links-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .grid-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .footer-social {
+        border-right: none;
+        padding-right: 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .nav-item {
+        min-width: 100%;
+    }
+
+    .grid-container {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-card {
+        max-width: 100%;
+        min-width: 100%;
+    }
+}/* --- APKA ORIGINAL CODE WAISE HI RAHAY GA --- */
+
+/* Hamburger Menu Styling - Desktop pe hide rahega */
+.menu-toggle {
+    display: none;
+    color: white;
+    font-size: 24px;
+    padding: 15px;
+    cursor: pointer;
+    width: 100%;
+    text-align: right;
+    background: rgba(0,0,0,0.1);
+}
+
+/* --- RESPONSIVENESS KO OR BEHTAR KIYA HAI --- */
+
+@media (max-width: 992px) {
+    .centerimg {
+        grid-template-columns: 1fr; /* Sidebar ko content ke upar le aye */
+        text-align: center;
+    }
+    
+    .official-bio {
+        padding-left: 0 !important; /* Fixed padding mobile pe khatam */
+        text-align: justify;
+    }
+
+    .img3 img, .img4 img, .imgp img {
+        width: 80% !important;
+        height: auto !important;
+        margin: 10px auto !important;
+    }
+}
+
+@media (max-width: 768px) {
+    /* Navbar to Hamburger Logic */
+    .menu-toggle {
+        display: block; /* Mobile pe toggle dikhega */
+    }
+
+    .custom-navbar {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .nav-item {
+        display: none; /* Default mein menu band rahega */
+        width: 100%;
+        text-align: left;
+        padding: 15px 20px;
+        border-right: none;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    /* Jab JS se 'active' class add hogi tab menu dikhega */
+    .custom-navbar.active .nav-item {
+        display: flex;
+    }
+
+    /* Header adjustments */
+    .main-header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    /* Grid/Cards adjustments */
+    .grid-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .profile-card img {
+        width: 140px;
+        height: 160px;
+    }
+}
+
+@media (max-width: 480px) {
+    .grid-container {
+        grid-template-columns: 1fr; /* Mobile pe 1 column update cards */
+    }
+
+    .footer-links-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .logo {
+        max-height: 60px;
+    }
+}

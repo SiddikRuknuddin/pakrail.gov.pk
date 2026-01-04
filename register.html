@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up | EasyWay</title>
+    <link rel="stylesheet" href="style4.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo-container">
+            <img src="./assets/logo.png" alt="Logo">
+            <img src="./assets/easyWayLogo.4e7da140.png" alt="EasyWay">
+        </div>
+        <div class="naveitem">
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-item">Home</a></li>
+                <li><a href="#">Train Timings</a></li>
+                <li><a href="#">Tickets</a></li>
+                <li><a href="#">Order</a></li>
+                <li><a href="#">My</a></li>
+
+            </ul>
+        </div>
+
+    </nav>
+
+    <div class="form-container">
+        <h2>Sign up</h2>
+        <form id="signupForm">
+
+            <div class="form-row">
+                <label><span class="required">*</span> Real Name</label>
+                <input type="text" name="realName" required>
+            </div>
+
+            <div class="form-row">
+                <label><span class="required">*</span> Mobile No.</label>
+                <div class="input-split">
+                    <input type="text" placeholder="Mobile Number" required>
+                    <select>
+                        <option>Zong</option>
+                        <option>Jazz</option>
+                        <option>Telenor</option>
+                        <option>Ufone</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <label><span class="required">*</span> Email Address</label>
+                <input type="email" name="email" required>
+            </div>
+
+            <div class="form-row">
+                <label><span class="required">*</span> Email Code</label>
+                <div class="verification-area">
+                    <p class="spam-warning">Check your spam folder if you don't see the mail.</p>
+                    <div class="input-split">
+                        <input type="text" placeholder="Enter code">
+                        <button type="button" class="btn-get-code">Get Code</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <label><span class="required">*</span> ID Type</label>
+                <select>
+                    <option>CNIC</option>
+                    <option>Passport</option>
+                </select>
+            </div>
+
+            <div class="form-row">
+                <label><span class="required">*</span> CNIC No.</label>
+                <input type="text" placeholder="XXXXX-XXXXXXX-X">
+            </div>
+
+            <div class="form-row">
+                <label>Date of birth</label>
+                <input type="date">
+            </div>
+
+            <div class="form-row">
+                <label>Gender</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="gender"> Male</label>
+                    <label><input type="radio" name="gender"> Female</label>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <label><span class="required">*</span> Password</label>
+                <input type="password" required>
+            </div>
+
+            <div class="form-row">
+                <label><span class="required">*</span> Verification</label>
+                <div class="captcha-row">
+                    <input type="text" placeholder="Enter code">
+                    <div class="captcha-box">8847</div>
+                    <i class="fa-solid fa-rotate-right refresh-icon"></i>
+                </div>
+            </div>
+
+            <div class="terms-row">
+                <input type="checkbox" id="terms" required>
+                <label for="terms" style="text-align: left; font-size: 12px;">
+                    I agree to the <a href="#" style="color: #5d744b;">Terms of Service</a> and <a href="#"
+                        style="color: #5d744b;">Privacy Policy</a>.
+                </label>
+            </div>
+
+            <button type="submit" class="btn-submit">Submit</button>
+        </form>
+    </div>
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-row top-row">
+                <h3>Call Center: 051-9272117</h3>
+            </div>
+
+            <div class="footer-row columns-row">
+                <div class="footer-col">
+                    <h4>About Us</h4>
+                    <a href="#">Privacy Policy</a>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Customer Support</h4>
+                    <a href="#">FAQs</a>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contact with Us</h4>
+                    <div class="social-icons">
+                        <a href="#" class="twitter-icon">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Logo_of_Twitter.svg"
+                                alt="Twitter" width="30">
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Download App</h4>
+                    <div class="app-links">
+                        <a href="#"><img
+                                src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
+                                alt="App Store" height="40"></a>
+                        <a href="#"><img
+                                src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg"
+                                alt="Google Play" height="40"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

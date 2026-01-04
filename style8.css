@@ -1,0 +1,147 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.banner-container {
+    /* Gradient from dark green to a slightly lighter green */
+    background: linear-gradient(to right, #007000, #32cd32);
+    width: 100%;
+    padding: 40px 0;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 250px;
+}
+
+.logo-wrapper {
+    margin-bottom: 20px;
+}
+
+.logo {
+    width: 120px; /* Adjust size as needed */
+    height: auto;
+}
+
+.banner-text {
+    color: #E0E0E0; /* Off-white color */
+    font-size: 3rem;
+    font-weight: 900;
+    letter-spacing: 2px;
+    margin: 0;
+    text-transform: uppercase;
+    /* This shadow creates the "lifted" or 3D effect seen in the image */
+    text-shadow: 2px 4px 6px rgba(0, 0, 0, 0.4);
+}
+
+/* Responsive adjustment for smaller screens */
+@media (max-width: 768px) {
+    .banner-text {
+        font-size: 1.5rem;
+    }
+    .logo {
+        width: 80px;
+    }
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #e8f5e9; /* Light green background */
+}
+
+.page-background {
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+
+.card {
+  background: white;
+  width: 100%;
+  max-width: 800px;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.title-green {
+  color: #2e7d32;
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.divider {
+  border: 0;
+  height: 1px;
+  background: #2e7d32;
+  margin-bottom: 20px;
+}
+
+.description {
+  color: #333;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+/* Button Styling */
+.download-btn {
+  background-color: #6a1b9a; /* Purple */
+  color: white;
+  padding: 15px 30px;
+  border: none;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  transition: transform 0.2s;
+}
+
+.download-btn:hover {
+  transform: translateY(-2px);
+  background-color: #4a148c;
+}
+
+/* Instructions List Styling */
+.instruction-list {
+  text-align: left;
+  padding-left: 0;
+  list-style-position: inside;
+}
+
+.instruction-list > li {
+  background-color: #f1f8e9; /* Very light green row */
+  margin-bottom: 10px;
+  padding: 12px;
+  border-radius: 4px;
+  font-size: 13px;
+  color: #388e3c;
+  line-height: 1.5;
+}
+
+/* Alternating rows or specific highlight rows */
+.instruction-list > li:nth-child(even), .nested-container {
+  background-color: #dcedc8; /* Slightly darker green row */
+}
+
+.sub-list {
+  list-style: none;
+  padding-left: 20px;
+  margin-top: 10px;
+}
+
+.sub-list li {
+  background: #f1f8e9;
+  margin: 5px 0;
+  padding: 10px;
+  border-radius: 4px;
+  color: #2e7d32;
+}

@@ -1,0 +1,437 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f9f9f9;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    background-color: #ffffff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    border-bottom: 1px solid #eee;
+
+    position: sticky;
+    /* Navbar ko scroll ke sath top par rakhega */
+    top: 0;
+    /* Top se 0 distance par chipak jayega */
+    z-index: 1000;
+}
+
+/* Logo Styles */
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-container img {
+    height: 70px;
+    width: 160px;
+}
+
+
+
+.logo-text {
+    height: 45px;
+}
+
+/* Nav Link Styles */
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #333;
+    font-size: 18px;
+    font-weight: 500;
+    position: relative;
+    padding-bottom: 5px;
+}
+
+/* The Green Underline Effect for Active Link */
+.nav-links li a.active {
+    color: #5d744b;
+    /* Muted Olive Green */
+}
+
+.nav-links li a.active::after {
+    content: '';
+    position: absolute;
+    width: 30px;
+    height: 4px;
+    background-color: #5d744b;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 2px;
+}
+
+/* Login Button Styles */
+.login-btn {
+    background-color: #5d744b;
+    color: white;
+    padding: 10px 35px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 18px;
+    transition: background 0.3s ease;
+}
+
+.login-btn:hover {
+    background-color: #4a5d3c;
+}
+
+/* Responsive adjustment */
+@media (max-width: 900px) {
+    .nav-links {
+        display: none;
+        /* Hide links on mobile or add a burger menu */
+    }
+}
+
+/* Dropdown Container */
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+/* Dropdown Content (Hidden by Default) */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #ffffff;
+    min-width: 140px;
+    box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.1);
+    z-index: 1;
+    border-radius: 8px;
+    top: 100%;
+    left: 0;
+    margin-top: 10px;
+    overflow: hidden;
+    /* Ensures corners are rounded */
+}
+
+/* Links inside the dropdown */
+.dropdown-content a {
+    color: #333;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    font-size: 16px;
+    transition: background 0.2s;
+}
+
+/* Hover effect on dropdown links */
+.dropdown-content a:hover {
+    background-color: #f1f1f1;
+    color: #5d744b;
+}
+
+/* Show the dropdown menu on hover */
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+/* Visual indicator for the dropdown trigger */
+.dropbtn {
+    cursor: pointer;
+}
+
+
+
+/* --- Green Filter Bar (Centered) --- */
+.results-filter-bar {
+    background-color: #5d744b;
+    /* Theme Green */
+    padding: 20px 0 35px 0;
+    /* Bottom padding error message ke liye zyada rakhi hai */
+    display: flex;
+    justify-content: center;
+    /* Horizontal Center */
+    align-items: center;
+    /* Vertical Center */
+    width: 100%;
+}
+
+.filter-container {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    /* Items ko ek line mein center rakhta hai */
+    justify-content: center;
+    /* Pure group ko center karta hai */
+    width: 95%;
+    max-width: 1200px;
+    flex-wrap: wrap;
+    /* Mobile par items ko niche move karne ke liye */
+}
+
+.filter-group {
+    display: flex;
+    align-items: center;
+    background: white;
+    border-radius: 4px;
+    padding: 0 10px;
+    height: 42px;
+    /* Standard height */
+    position: relative;
+    border: 1px solid #ddd;
+}
+
+/* --- Actual Calendar Styling --- */
+.filter-group input[type="date"] {
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 14px;
+    color: #333;
+    cursor: pointer;
+    width: 100%;
+    min-width: 150px;
+}
+
+/* Calendar icon ka color thora green touch dene ke liye (Optional) */
+.filter-group input[type="date"]::-webkit-calendar-picker-indicator {
+    cursor: pointer;
+    opacity: 0.6;
+}
+
+.filter-group select {
+    border: none;
+    padding: 8px;
+    font-size: 13px;
+    outline: none;
+    background: transparent;
+    cursor: pointer;
+    color: #444;
+}
+
+.select-pair {
+    min-width: 380px;
+}
+
+.swap-icon {
+    margin: 0 10px;
+    color: #333;
+    font-weight: bold;
+}
+
+.error-msg {
+    position: absolute;
+    bottom: -20px;
+    left: 5px;
+    color: #ffcccc;
+    /* Light color for dark green bg */
+    font-size: 11px;
+    font-style: italic;
+}
+
+/* --- Search Button --- */
+.yellow-search-btn {
+    background-color: #f1c40f;
+    /* Image wala yellow */
+    border: none;
+    padding: 0 30px;
+    height: 42px;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    color: #333;
+    font-size: 14px;
+    transition: background 0.3s ease;
+}
+
+.yellow-search-btn:hover {
+    background-color: #d4ac0d;
+}
+
+/* --- Table Section & Nature Background --- */
+.table-section {
+    /* Nature dummy image with light overlay for readability */
+    background: linear-gradient(rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0.85)),
+        url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1920');
+    background-size: cover;
+    background-position: center;
+    padding: 0px 0;
+    display: flex;
+    justify-content: center;
+    height: 600px;
+}
+
+.table-wrapper {
+    background: white;
+    width: 80%;
+    max-width: 1200px;
+    border: 1px solid #c8d6bc;
+    border-radius: 8px;
+    overflow-x: auto;
+    /* Horizontal Scrollbar enabled */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* --- Scrollbar Customization --- */
+.table-wrapper::-webkit-scrollbar {
+    height: 8px;
+}
+
+.table-wrapper::-webkit-scrollbar-thumb {
+    background: #5d744b;
+    border-radius: 10px;
+}
+
+.table-wrapper::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+.train-table {
+    width: 100%;
+    min-width: 1000px;
+    /* Scroll bar trigger karne ke liye */
+    border-collapse: collapse;
+    font-size: 12px;
+}
+
+.train-table th {
+    background-color: #f8faf7;
+    border: 1px solid #d1dbca;
+    padding: 12px 5px;
+    color: #333;
+    font-weight: 600;
+}
+
+.train-table td {
+    border: 1px solid #d1dbca;
+    padding: 20px;
+    text-align: center;
+    color: #555;
+}
+
+.no-data {
+    color: #999;
+    padding: 50px !important;
+    font-size: 14px;
+}
+
+/* --- Compact Footer --- */
+.main-footer {
+    background-color: #444444;
+    color: white;
+    padding: 15px 10%;
+    font-size: 12px;
+}
+
+.footer-col h4 {
+    font-size: 14px;
+    margin-bottom: 8px;
+    color: #fff;
+}
+
+.footer-col a {
+    font-size: 12px;
+    color: #ccc;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 4px;
+}
+
+.app-links img {
+    height: 25px;
+    margin-right: 5px;
+}
+
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.top-row h3 {
+    /* Font size chota kiya aur gap khatam kiya */
+    font-size: 18px;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.columns-row {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.footer-col {
+    flex: 1;
+    min-width: 150px;
+    /* Width kam ki taake elements close rahein */
+}
+
+.footer-col h4 {
+    /* Font size ko 14px-15px kiya jo professional lagta hai */
+    font-size: 15px;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.footer-col a {
+    color: #cccccc;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 4px;
+    /* Links ke beech ka fasla mazeed kam kiya */
+    font-size: 13px;
+    /* Links ka font chota kiya */
+    transition: color 0.3s;
+}
+
+.footer-col a:hover {
+    color: white;
+}
+
+/* App Badges styling ko slim kiya */
+.app-links {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.app-links img {
+    height: 28px;
+    /* Badges ki height 28px kar di taake footer stretch na ho */
+    border-radius: 4px;
+}
+
+.social-icons .twitter-icon img {
+    background: #00acee;
+    padding: 4px;
+    width: 24px;
+    /* Icon size chota kiya */
+    height: 24px;
+    border-radius: 50%;
+}
+
+/* Mobile Friendly */
+@media (max-width: 768px) {
+    .columns-row {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .main-footer {
+        text-align: center;
+    }
+
+    .app-links {
+        justify-content: center;
+    }
+}
